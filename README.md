@@ -1,2 +1,3 @@
 # landingpageodin
 Landing Page Project The Odin Project
+I will have just barely scratched the surface of basic html and css....nothing to be OVERLY excited about.. remember the real badass stuff is in the NEXT course so the sooner you stop fucking around and sauce this easy shit we can continue and get onto what makes these companies dicks hard as a Dev you are so destined to be all of sudden. Remember, you've done everything you can to have the life. This controls your future. Literally. Have fun and make sure you learn everything it's going to make everything in life easier and doors open you never imagined.
