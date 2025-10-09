@@ -1,0 +1,33 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+*{
+  box-sizing: border-box;
+  background-color: #1F2937 ;
+ 
+}
+#hero { 
+    padding: 50px;
+    margin: 100px;
+   
+}
+html{
+  font-family: 'Roboto Mono';
+
+
+}
+
+header{
+ color: #F9FAF8;
+ font-size: 12px;
+
+}
+
+ul , a {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  color: #F9FAF8;
+  list-style-type: none;
+ text-decoration: none;
+}
